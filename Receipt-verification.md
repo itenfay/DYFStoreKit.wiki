@@ -8,7 +8,8 @@ The reference verifier is outlined below.
 You create and return a receipt verifier(`DYFStoreReceiptVerifier`) by using lazy loading.
 
 ```
-- (DYFStoreReceiptVerifier *)receiptVerifier {
+- (DYFStoreReceiptVerifier *)receiptVerifier 
+{
     if (!_receiptVerifier) {
         _receiptVerifier = [[DYFStoreReceiptVerifier alloc] init];
         _receiptVerifier.delegate = self;
@@ -20,9 +21,9 @@ You create and return a receipt verifier(`DYFStoreReceiptVerifier`) by using laz
 &emsp; The receipt verifier delegates receipt verification, enabling you to provide your own implementation using the `DYFStoreReceiptVerifierDelegate` protocol:
 
 ```
-- (void)verifyReceiptDidFinish:(nonnull DYFStoreReceiptVerifier *)verifier didReceiveData:(nullable NSDictionary *)data;
+- (void)verifyReceiptDidFinish:(nonnull DYFStoreReceiptVerifier *)verifier didReceiveData:(nullable NSDictionary *)data {}
 
-- (void)verifyReceipt:(nonnull DYFStoreReceiptVerifier *)verifier didFailWithError:(nonnull NSError *)error;
+- (void)verifyReceipt:(nonnull DYFStoreReceiptVerifier *)verifier didFailWithError:(nonnull NSError *)error {}
 ```
 
 You can start verifying the in-app purchase receipt. 
@@ -30,7 +31,7 @@ You can start verifying the in-app purchase receipt.
 ```
 // Fetches the data of the bundle’s App Store receipt. 
 NSData *data = receiptData ?: [NSData dataWithContentsOfURL:DYFStore.receiptURL];
-DGLog(@"data: %@", data);
+DYFStoreLog(@"data: %@", data);
 
 [_receiptVerifier verifyReceipt:data];
 
