@@ -1,14 +1,13 @@
-
 The preferred way for adding `DYFStoreKit` to your project is using [CocoaPods](https://cocoapods.org):
 
 ```
 pod 'DYFStoreKit'
 ```
 
-`OR`
+Or
 
 ``` 
-pod 'DYFStoreKit', '~> 2.1.2'
+pod 'DYFStoreKit', '~> 2.2.0'
 ```
 
-This will add the `DYFStoreKit` core to your project. `DYFStoreKit` also provides reference implementations for [Receipt verification](https://github.com/chenxing640/DYFStoreKit/wiki/Receipt-verification) and [Transaction persistence](https://github.com/chenxing640/DYFStoreKit/wiki/Transaction-persistence).
+This will add the `DYFStoreKit` core to your project. `DYFStoreKit` also provides reference implementations for [Receipt verification](https://github.com/itenfay/DYFStoreKit/wiki/Receipt-verification) and [Transaction persistence](https://github.com/itenfay/DYFStoreKit/wiki/Transaction-persistence).
