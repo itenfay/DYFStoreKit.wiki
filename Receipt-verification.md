@@ -1,4 +1,3 @@
-
 `DYFStoreKit` doesn't perform receipt verification by default, but provides reference implementations. You can implement your own custom verification or use the reference verifier provided by the library.
 
 The reference verifier is outlined below.
@@ -22,7 +21,6 @@ You create and return a receipt verifier(`DYFStoreReceiptVerifier`) by using laz
 
 ```
 - (void)verifyReceiptDidFinish:(nonnull DYFStoreReceiptVerifier *)verifier didReceiveData:(nullable NSDictionary *)data {}
-
 - (void)verifyReceipt:(nonnull DYFStoreReceiptVerifier *)verifier didFailWithError:(nonnull NSError *)error {}
 ```
 
